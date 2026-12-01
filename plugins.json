@@ -1,0 +1,22 @@
+[
+  {
+    "iconUrl": "https://anichan.to/favicon.ico",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/himadarski/c3-plugins",
+    "fileSize": 21247,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "FairyRoot"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "version": 1,
+    "internalName": "AniChan",
+    "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/AniChan.cs3",
+    "name": "AniChan"
+  }
+]
