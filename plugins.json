@@ -23,7 +23,7 @@
     "iconUrl": "https://animekai.be/storage/media/2026/05/favicon.webp",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/himadarski/c3-plugins",
-    "fileSize": 20933,
+    "fileSize": 21234,
     "status": 1,
     "language": "en",
     "authors": [
@@ -34,7 +34,7 @@
       "AnimeMovie",
       "OVA"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "AnimeKai",
     "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/AnimeKai.cs3",
     "name": "AnimeKai"
