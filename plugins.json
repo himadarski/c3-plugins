@@ -270,5 +270,24 @@
     "internalName": "Anistream",
     "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/Anistream.cs3",
     "name": "Anistream"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/icons/justanime.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/himadarski/c3-plugins",
+    "fileSize": 27545,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "FairyRoot"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie"
+    ],
+    "version": 1,
+    "internalName": "JustAnime",
+    "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/JustAnime.cs3",
+    "name": "JustAnime"
   }
 ]
