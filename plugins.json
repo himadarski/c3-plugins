@@ -57,5 +57,24 @@
     "internalName": "Atlantic",
     "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/Atlantic.cs3",
     "name": "Atlantic"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/icons/shuttletv.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/himadarski/c3-plugins",
+    "fileSize": 20268,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "FairyRoot"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "Shuttle",
+    "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/Shuttle.cs3",
+    "name": "ShuttleTV"
   }
 ]
