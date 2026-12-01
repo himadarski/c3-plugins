@@ -153,5 +153,25 @@
     "internalName": "SevenMovies",
     "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/SevenMovies.cs3",
     "name": "7Movies"
+  },
+  {
+    "iconUrl": "https://anikage.cc/favicon.ico",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/himadarski/c3-plugins",
+    "fileSize": 24639,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "FairyRoot"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "version": 1,
+    "internalName": "AniKage",
+    "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/AniKage.cs3",
+    "name": "AniKage"
   }
 ]
