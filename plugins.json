@@ -1,119 +1,137 @@
 [
-  {
-    "iconUrl": "https://anichan.to/favicon.ico",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/himadarski/c3-plugins",
-    "fileSize": 21247,
-    "status": 1,
-    "language": "en",
-    "authors": [
-      "FairyRoot"
-    ],
-    "tvTypes": [
-      "Anime",
-      "AnimeMovie",
-      "OVA"
-    ],
-    "version": 1,
-    "internalName": "AniChan",
-    "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/AniChan.cs3",
-    "name": "AniChan"
-  },
-  {
-    "iconUrl": "https://animekai.be/storage/media/2026/05/favicon.webp",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/himadarski/c3-plugins",
-    "fileSize": 21234,
-    "status": 1,
-    "language": "en",
-    "authors": [
-      "FairyRoot"
-    ],
-    "tvTypes": [
-      "Anime",
-      "AnimeMovie",
-      "OVA"
-    ],
-    "version": 2,
-    "internalName": "AnimeKai",
-    "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/AnimeKai.cs3",
-    "name": "AnimeKai"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/icons/atlantic.png",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/himadarski/c3-plugins",
-    "fileSize": 21760,
-    "status": 1,
-    "language": "en",
-    "authors": [
-      "FairyRoot"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 2,
-    "internalName": "Atlantic",
-    "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/Atlantic.cs3",
-    "name": "Atlantic"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/icons/reelix.png",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/himadarski/c3-plugins",
-    "fileSize": 35462,
-    "status": 1,
-    "language": "en",
-    "authors": [
-      "FairyRoot"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime"
-    ],
-    "version": 2,
-    "internalName": "Reelix",
-    "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/Reelix.cs3",
-    "name": "Reelix"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/icons/shuttletv.png",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/himadarski/c3-plugins",
-    "fileSize": 20268,
-    "status": 1,
-    "language": "ar",
-    "authors": [
-      "FairyRoot"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 1,
-    "internalName": "Shuttle",
-    "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/Shuttle.cs3",
-    "name": "ShuttleTV"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/icons/cinejoy.png",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/himadarski/c3-plugins",
-    "fileSize": 25511,
-    "status": 1,
-    "language": "en",
-    "authors": [
-      "FairyRoot"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 1,
-    "internalName": "CineJoy",
-    "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/CineJoy.cs3",
-    "name": "CineJoy"
-  }
+ {
+  "iconUrl": "https://anichan.to/favicon.ico",
+  "apiVersion": 1,
+  "repositoryUrl": "https://github.com/himadarski/c3-plugins",
+  "fileSize": 21247,
+  "status": 1,
+  "language": "en",
+  "authors": [
+   "FairyRoot"
+  ],
+  "tvTypes": [
+   "Anime",
+   "AnimeMovie",
+   "OVA"
+  ],
+  "version": 1,
+  "internalName": "AniChan",
+  "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/AniChan.cs3",
+  "name": "AniChan"
+ },
+ {
+  "iconUrl": "https://animekai.be/storage/media/2026/05/favicon.webp",
+  "apiVersion": 1,
+  "repositoryUrl": "https://github.com/himadarski/c3-plugins",
+  "fileSize": 21234,
+  "status": 1,
+  "language": "en",
+  "authors": [
+   "FairyRoot"
+  ],
+  "tvTypes": [
+   "Anime",
+   "AnimeMovie",
+   "OVA"
+  ],
+  "version": 2,
+  "internalName": "AnimeKai",
+  "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/AnimeKai.cs3",
+  "name": "AnimeKai"
+ },
+ {
+  "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/icons/atlantic.png",
+  "apiVersion": 1,
+  "repositoryUrl": "https://github.com/himadarski/c3-plugins",
+  "fileSize": 21760,
+  "status": 1,
+  "language": "en",
+  "authors": [
+   "FairyRoot"
+  ],
+  "tvTypes": [
+   "Movie",
+   "TvSeries"
+  ],
+  "version": 2,
+  "internalName": "Atlantic",
+  "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/Atlantic.cs3",
+  "name": "Atlantic"
+ },
+ {
+  "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/icons/reelix.png",
+  "apiVersion": 1,
+  "repositoryUrl": "https://github.com/himadarski/c3-plugins",
+  "fileSize": 35462,
+  "status": 1,
+  "language": "en",
+  "authors": [
+   "FairyRoot"
+  ],
+  "tvTypes": [
+   "Movie",
+   "TvSeries",
+   "Anime"
+  ],
+  "version": 2,
+  "internalName": "Reelix",
+  "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/Reelix.cs3",
+  "name": "Reelix"
+ },
+ {
+  "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/icons/shuttletv.png",
+  "apiVersion": 1,
+  "repositoryUrl": "https://github.com/himadarski/c3-plugins",
+  "fileSize": 20268,
+  "status": 1,
+  "language": "ar",
+  "authors": [
+   "FairyRoot"
+  ],
+  "tvTypes": [
+   "Movie",
+   "TvSeries"
+  ],
+  "version": 1,
+  "internalName": "Shuttle",
+  "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/Shuttle.cs3",
+  "name": "ShuttleTV"
+ },
+ {
+  "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/icons/cinejoy.png",
+  "apiVersion": 1,
+  "repositoryUrl": "https://github.com/himadarski/c3-plugins",
+  "fileSize": 25511,
+  "status": 1,
+  "language": "en",
+  "authors": [
+   "FairyRoot"
+  ],
+  "tvTypes": [
+   "Movie",
+   "TvSeries"
+  ],
+  "version": 1,
+  "internalName": "CineJoy",
+  "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/CineJoy.cs3",
+  "name": "CineJoy"
+ },
+ {
+  "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/icons/timstreams.png",
+  "apiVersion": 1,
+  "repositoryUrl": "https://github.com/himadarski/c3-plugins",
+  "fileSize": 21298,
+  "status": 1,
+  "language": "en",
+  "authors": [
+   "FairyRoot"
+  ],
+  "tvTypes": [
+   "Live"
+  ],
+  "version": 2,
+  "internalName": "TimStreams",
+  "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/TimStreams.cs3",
+  "name": "TimStreams"
+ }
 ]
