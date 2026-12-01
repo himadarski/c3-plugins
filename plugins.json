@@ -251,5 +251,24 @@
     "internalName": "Miruro",
     "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/Miruro.cs3",
     "name": "Miruro"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/icons/anistream.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/himadarski/c3-plugins",
+    "fileSize": 34719,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "FairyRoot"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie"
+    ],
+    "version": 1,
+    "internalName": "Anistream",
+    "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/Anistream.cs3",
+    "name": "Anistream"
   }
 ]
