@@ -218,7 +218,7 @@
     "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/icons/vumeto.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/himadarski/c3-plugins",
-    "fileSize": 27311,
+    "fileSize": 33255,
     "status": 1,
     "language": "en",
     "authors": [
@@ -228,7 +228,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "Vumeto",
     "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/Vumeto.cs3",
     "name": "Vumeto"
