@@ -289,5 +289,24 @@
     "internalName": "JustAnime",
     "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/JustAnime.cs3",
     "name": "JustAnime"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/icons/flemmix.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/himadarski/c3-plugins",
+    "fileSize": 43606,
+    "status": 1,
+    "language": "fr",
+    "authors": [
+      "FairyRoot"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "Flemmix",
+    "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/Flemmix.cs3",
+    "name": "Flemmix"
   }
 ]
