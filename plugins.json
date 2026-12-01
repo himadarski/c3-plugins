@@ -237,7 +237,7 @@
     "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/icons/miruro.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/himadarski/c3-plugins",
-    "fileSize": 32096,
+    "fileSize": 32253,
     "status": 1,
     "language": "en",
     "authors": [
@@ -247,7 +247,7 @@
       "Anime",
       "AnimeMovie"
     ],
-    "version": 2,
+    "version": 3,
     "internalName": "Miruro",
     "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/Miruro.cs3",
     "name": "Miruro"
@@ -256,7 +256,7 @@
     "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/icons/anistream.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/himadarski/c3-plugins",
-    "fileSize": 35050,
+    "fileSize": 35102,
     "status": 1,
     "language": "en",
     "authors": [
@@ -266,7 +266,7 @@
       "Anime",
       "AnimeMovie"
     ],
-    "version": 2,
+    "version": 3,
     "internalName": "Anistream",
     "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/Anistream.cs3",
     "name": "Anistream"
@@ -275,7 +275,7 @@
     "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/icons/justanime.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/himadarski/c3-plugins",
-    "fileSize": 28434,
+    "fileSize": 27709,
     "status": 1,
     "language": "en",
     "authors": [
@@ -285,7 +285,7 @@
       "Anime",
       "AnimeMovie"
     ],
-    "version": 2,
+    "version": 3,
     "internalName": "JustAnime",
     "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/JustAnime.cs3",
     "name": "JustAnime"
