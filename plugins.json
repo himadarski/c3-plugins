@@ -117,24 +117,6 @@
     "name": "CineJoy"
   },
   {
-    "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/icons/timstreams.png",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/himadarski/c3-plugins",
-    "fileSize": 22337,
-    "status": 1,
-    "language": "en",
-    "authors": [
-      "FairyRoot"
-    ],
-    "tvTypes": [
-      "Live"
-    ],
-    "version": 3,
-    "internalName": "TimStreams",
-    "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/TimStreams.cs3",
-    "name": "TimStreams"
-  },
-  {
     "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/icons/movy.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/himadarski/c3-plugins",
