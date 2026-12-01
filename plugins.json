@@ -256,7 +256,7 @@
     "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/icons/anistream.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/himadarski/c3-plugins",
-    "fileSize": 34719,
+    "fileSize": 35050,
     "status": 1,
     "language": "en",
     "authors": [
@@ -266,7 +266,7 @@
       "Anime",
       "AnimeMovie"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "Anistream",
     "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/Anistream.cs3",
     "name": "Anistream"
