@@ -59,32 +59,12 @@
     "name": "Atlantic"
   },
   {
-    "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/icons/reelix.png",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/himadarski/c3-plugins",
-    "fileSize": 35462,
-    "status": 1,
-    "language": "en",
-    "authors": [
-      "FairyRoot"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime"
-    ],
-    "version": 2,
-    "internalName": "Reelix",
-    "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/Reelix.cs3",
-    "name": "Reelix"
-  },
-  {
     "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/icons/shuttletv.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/himadarski/c3-plugins",
     "fileSize": 20268,
     "status": 1,
-    "language": "ar",
+    "language": "en",
     "authors": [
       "FairyRoot"
     ],
@@ -96,5 +76,23 @@
     "internalName": "Shuttle",
     "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/Shuttle.cs3",
     "name": "ShuttleTV"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/icons/timstreams.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/himadarski/c3-plugins",
+    "fileSize": 16841,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "FairyRoot"
+    ],
+    "tvTypes": [
+      "Live"
+    ],
+    "version": 1,
+    "internalName": "TimStreams",
+    "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/TimStreams.cs3",
+    "name": "TimStreams"
   }
 ]
