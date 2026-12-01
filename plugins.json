@@ -18,5 +18,25 @@
     "internalName": "AniChan",
     "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/AniChan.cs3",
     "name": "AniChan"
+  },
+  {
+    "iconUrl": "https://animekai.be/storage/media/2026/05/favicon.webp",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/himadarski/c3-plugins",
+    "fileSize": 20933,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "FairyRoot"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "version": 1,
+    "internalName": "AnimeKai",
+    "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/AnimeKai.cs3",
+    "name": "AnimeKai"
   }
 ]
