@@ -275,7 +275,7 @@
     "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/icons/justanime.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/himadarski/c3-plugins",
-    "fileSize": 27545,
+    "fileSize": 28434,
     "status": 1,
     "language": "en",
     "authors": [
@@ -285,7 +285,7 @@
       "Anime",
       "AnimeMovie"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "JustAnime",
     "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/JustAnime.cs3",
     "name": "JustAnime"
