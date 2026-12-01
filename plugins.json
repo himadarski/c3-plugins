@@ -59,10 +59,10 @@
     "name": "Atlantic"
   },
   {
-    "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/icons/shuttletv.png",
+    "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/icons/reelix.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/himadarski/c3-plugins",
-    "fileSize": 20268,
+    "fileSize": 27258,
     "status": 1,
     "language": "en",
     "authors": [
@@ -70,11 +70,12 @@
     ],
     "tvTypes": [
       "Movie",
-      "TvSeries"
+      "TvSeries",
+      "Anime"
     ],
     "version": 1,
-    "internalName": "Shuttle",
-    "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/Shuttle.cs3",
-    "name": "ShuttleTV"
+    "internalName": "Reelix",
+    "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/Reelix.cs3",
+    "name": "Reelix"
   }
 ]
