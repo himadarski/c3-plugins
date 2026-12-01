@@ -232,5 +232,24 @@
     "internalName": "Vumeto",
     "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/Vumeto.cs3",
     "name": "Vumeto"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/icons/miruro.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/himadarski/c3-plugins",
+    "fileSize": 31762,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "FairyRoot"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie"
+    ],
+    "version": 1,
+    "internalName": "Miruro",
+    "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/Miruro.cs3",
+    "name": "Miruro"
   }
 ]
