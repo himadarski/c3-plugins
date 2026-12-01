@@ -62,7 +62,7 @@
     "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/icons/reelix.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/himadarski/c3-plugins",
-    "fileSize": 27258,
+    "fileSize": 35462,
     "status": 1,
     "language": "en",
     "authors": [
@@ -73,7 +73,7 @@
       "TvSeries",
       "Anime"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "Reelix",
     "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/Reelix.cs3",
     "name": "Reelix"
