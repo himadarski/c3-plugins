@@ -81,7 +81,7 @@
     "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/icons/timstreams.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/himadarski/c3-plugins",
-    "fileSize": 16841,
+    "fileSize": 21298,
     "status": 1,
     "language": "en",
     "authors": [
@@ -90,7 +90,7 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "TimStreams",
     "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/TimStreams.cs3",
     "name": "TimStreams"
