@@ -1,0 +1,9 @@
+{
+  "name": "HIMA",
+  "description": "CloudStream 3 plugin repository (HIMA)",
+  "iconUrl": null,
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/himadarski/c3-plugins/main/plugins.json"
+  ]
+}
