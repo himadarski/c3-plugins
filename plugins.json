@@ -237,7 +237,7 @@
     "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/icons/miruro.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/himadarski/c3-plugins",
-    "fileSize": 31762,
+    "fileSize": 32096,
     "status": 1,
     "language": "en",
     "authors": [
@@ -247,7 +247,7 @@
       "Anime",
       "AnimeMovie"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "Miruro",
     "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/Miruro.cs3",
     "name": "Miruro"
