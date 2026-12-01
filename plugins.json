@@ -193,5 +193,25 @@
     "internalName": "DramaHQ",
     "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/DramaHQ.cs3",
     "name": "DramaHQ"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/icons/kisskh.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/himadarski/c3-plugins",
+    "fileSize": 28700,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "FairyRoot"
+    ],
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 1,
+    "internalName": "KissKH",
+    "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/KissKH.cs3",
+    "name": "KissKH"
   }
 ]
