@@ -213,5 +213,24 @@
     "internalName": "KissKH",
     "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/KissKH.cs3",
     "name": "KissKH"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/icons/vumeto.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/himadarski/c3-plugins",
+    "fileSize": 27311,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "FairyRoot"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "Vumeto",
+    "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/Vumeto.cs3",
+    "name": "Vumeto"
   }
 ]
