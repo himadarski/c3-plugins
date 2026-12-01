@@ -134,5 +134,24 @@
     "internalName": "Movy",
     "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/Movy.cs3",
     "name": "Movy"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/icons/sevenmovies.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/himadarski/c3-plugins",
+    "fileSize": 35501,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "FairyRoot"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "SevenMovies",
+    "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/SevenMovies.cs3",
+    "name": "7Movies"
   }
 ]
