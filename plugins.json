@@ -43,7 +43,7 @@
     "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/icons/atlantic.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/himadarski/c3-plugins",
-    "fileSize": 30938,
+    "fileSize": 21760,
     "status": 1,
     "language": "en",
     "authors": [
@@ -53,7 +53,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 3,
+    "version": 2,
     "internalName": "Atlantic",
     "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/Atlantic.cs3",
     "name": "Atlantic"
@@ -289,5 +289,24 @@
     "internalName": "JustAnime",
     "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/JustAnime.cs3",
     "name": "JustAnime"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/icons/nunflix.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/himadarski/c3-plugins",
+    "fileSize": 27288,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "FairyRoot"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "Nunflix",
+    "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/Nunflix.cs3",
+    "name": "Nunflix"
   }
 ]
