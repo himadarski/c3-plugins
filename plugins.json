@@ -294,7 +294,7 @@
     "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/icons/nunflix.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/himadarski/c3-plugins",
-    "fileSize": 27288,
+    "fileSize": 31610,
     "status": 1,
     "language": "en",
     "authors": [
@@ -304,7 +304,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "Nunflix",
     "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/Nunflix.cs3",
     "name": "Nunflix"
