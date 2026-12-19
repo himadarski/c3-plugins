@@ -312,7 +312,7 @@
   {
     "internalName": "PitaTv",
     "name": "PitaTV",
-    "version": 1,
+    "version": 2,
     "tvTypes": [
       "Live"
     ],
@@ -322,7 +322,7 @@
     ],
     "status": 1,
     "apiVersion": 1,
-    "fileSize": 25081,
+    "fileSize": 34439,
     "iconUrl": "https://pitadz14.github.io/PITA_Tv/icons/icon-192x192.png",
     "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/PitaTv.cs3",
     "repositoryUrl": "https://github.com/himadarski/c3-plugins"
