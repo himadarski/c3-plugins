@@ -308,5 +308,23 @@
     "internalName": "Nunflix",
     "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/Nunflix.cs3",
     "name": "Nunflix"
+  },
+  {
+    "internalName": "PitaTv",
+    "name": "PitaTV",
+    "version": 1,
+    "tvTypes": [
+      "Live"
+    ],
+    "language": "ar",
+    "authors": [
+      "PitaTV"
+    ],
+    "status": 1,
+    "apiVersion": 1,
+    "fileSize": 25081,
+    "iconUrl": "https://pitadz14.github.io/PITA_Tv/icons/icon-192x192.png",
+    "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/PitaTv.cs3",
+    "repositoryUrl": "https://github.com/himadarski/c3-plugins"
   }
 ]
