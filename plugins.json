@@ -3,7 +3,7 @@
     "iconUrl": "https://anichan.to/favicon.ico",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/himadarski/c3-plugins",
-    "fileSize": 21247,
+    "fileSize": 23825,
     "status": 1,
     "language": "en",
     "authors": [
@@ -14,7 +14,7 @@
       "AnimeMovie",
       "OVA"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "AniChan",
     "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/AniChan.cs3",
     "name": "AniChan"
@@ -43,7 +43,7 @@
     "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/icons/atlantic.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/himadarski/c3-plugins",
-    "fileSize": 21760,
+    "fileSize": 30938,
     "status": 1,
     "language": "en",
     "authors": [
@@ -53,7 +53,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 2,
+    "version": 3,
     "internalName": "Atlantic",
     "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/Atlantic.cs3",
     "name": "Atlantic"
@@ -256,7 +256,7 @@
     "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/icons/anistream.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/himadarski/c3-plugins",
-    "fileSize": 35102,
+    "fileSize": 36405,
     "status": 1,
     "language": "en",
     "authors": [
@@ -266,7 +266,7 @@
       "Anime",
       "AnimeMovie"
     ],
-    "version": 3,
+    "version": 4,
     "internalName": "Anistream",
     "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/Anistream.cs3",
     "name": "Anistream"
