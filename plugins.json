@@ -158,7 +158,7 @@
     "iconUrl": "https://anikage.cc/favicon.ico",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/himadarski/c3-plugins",
-    "fileSize": 24639,
+    "fileSize": 24528,
     "status": 1,
     "language": "en",
     "authors": [
@@ -169,7 +169,7 @@
       "AnimeMovie",
       "OVA"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "AniKage",
     "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/AniKage.cs3",
     "name": "AniKage"
