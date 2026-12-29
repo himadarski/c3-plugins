@@ -3,7 +3,7 @@
     "iconUrl": "https://anichan.to/favicon.ico",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/himadarski/c3-plugins",
-    "fileSize": 23825,
+    "fileSize": 23171,
     "status": 1,
     "language": "en",
     "authors": [
@@ -14,7 +14,7 @@
       "AnimeMovie",
       "OVA"
     ],
-    "version": 2,
+    "version": 3,
     "internalName": "AniChan",
     "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/AniChan.cs3",
     "name": "AniChan"
@@ -62,7 +62,7 @@
     "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/icons/reelix.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/himadarski/c3-plugins",
-    "fileSize": 35462,
+    "fileSize": 37212,
     "status": 1,
     "language": "en",
     "authors": [
@@ -73,7 +73,7 @@
       "TvSeries",
       "Anime"
     ],
-    "version": 2,
+    "version": 3,
     "internalName": "Reelix",
     "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/Reelix.cs3",
     "name": "Reelix"
@@ -120,7 +120,7 @@
     "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/icons/movy.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/himadarski/c3-plugins",
-    "fileSize": 28995,
+    "fileSize": 29024,
     "status": 1,
     "language": "en",
     "authors": [
@@ -130,7 +130,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "Movy",
     "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/Movy.cs3",
     "name": "Movy"
@@ -139,7 +139,7 @@
     "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/icons/sevenmovies.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/himadarski/c3-plugins",
-    "fileSize": 35501,
+    "fileSize": 35323,
     "status": 1,
     "language": "en",
     "authors": [
@@ -149,7 +149,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "SevenMovies",
     "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/SevenMovies.cs3",
     "name": "7Movies"
@@ -173,26 +173,6 @@
     "internalName": "AniKage",
     "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/AniKage.cs3",
     "name": "AniKage"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/icons/dramahq.png",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/himadarski/c3-plugins",
-    "fileSize": 24722,
-    "status": 1,
-    "language": "en",
-    "authors": [
-      "FairyRoot"
-    ],
-    "tvTypes": [
-      "AsianDrama",
-      "TvSeries",
-      "Movie"
-    ],
-    "version": 2,
-    "internalName": "DramaHQ",
-    "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/DramaHQ.cs3",
-    "name": "DramaHQ"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/icons/kisskh.png",
@@ -310,21 +290,21 @@
     "name": "Nunflix"
   },
   {
-    "internalName": "PitaTv",
-    "name": "PitaTV",
-    "version": 2,
-    "tvTypes": [
-      "Live"
-    ],
+    "iconUrl": "https://pitadz14.github.io/PITA_Tv/icons/icon-192x192.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/himadarski/c3-plugins",
+    "fileSize": 34439,
+    "status": 1,
     "language": "ar",
     "authors": [
       "PitaTV"
     ],
-    "status": 1,
-    "apiVersion": 1,
-    "fileSize": 34439,
-    "iconUrl": "https://pitadz14.github.io/PITA_Tv/icons/icon-192x192.png",
+    "tvTypes": [
+      "Live"
+    ],
+    "version": 2,
+    "internalName": "PitaTv",
     "url": "https://raw.githubusercontent.com/himadarski/c3-plugins/main/PitaTv.cs3",
-    "repositoryUrl": "https://github.com/himadarski/c3-plugins"
+    "name": "PitaTV"
   }
 ]
